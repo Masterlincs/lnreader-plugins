@@ -85,5 +85,13 @@
     "options": {
       "browsePage": "stories"
     }
+  },
+  {
+    "id": "springofromance",
+    "sourceSite": "https://springofromance.com/",
+    "sourceName": "Spring of Romance",
+    "options": {
+      "browsePage": "stories"
+    }
   }
 ]

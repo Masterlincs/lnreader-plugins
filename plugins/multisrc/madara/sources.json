@@ -652,5 +652,46 @@
       "lang": "Spanish",
       "useNewChapterEndpoint": true
     }
+  },
+  {
+    "id": "archtranslation",
+    "sourceSite": "https://archtranslation.com/",
+    "sourceName": "ArchTranslation",
+    "options": {
+      "useNewChapterEndpoint": true
+    }
+  },
+  {
+    "id": "novelreact",
+    "sourceSite": "https://novelreact.net/",
+    "sourceName": "NovelReact",
+    "options": {
+      "useNewChapterEndpoint": true
+    }
+  },
+  {
+    "id": "novellounge",
+    "sourceSite": "https://novellounge.com/",
+    "sourceName": "Novel Lounge",
+    "options": {
+      "useNewChapterEndpoint": true
+    }
+  },
+  {
+    "id": "whizzerwebnovels",
+    "sourceSite": "https://whatsawhizzerwebnovels.com/",
+    "sourceName": "What's A Whizzer Web Novels",
+    "options": {
+      "useNewChapterEndpoint": true
+    }
+  },
+  {
+    "id": "hispanovelas",
+    "sourceSite": "https://hispanovelas.com/",
+    "sourceName": "Hispanovelas",
+    "options": {
+      "useNewChapterEndpoint": true,
+      "lang": "Spanish"
+    }
   }
 ]
